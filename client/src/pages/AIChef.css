@@ -1,0 +1,1140 @@
+/* =========================================================
+   AI CHEF PAGE
+   ========================================================= */
+
+.ai-chef-page {
+  min-height: 100vh;
+  background: #f7faf8;
+  color: #17231d;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.ai-chef-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  min-height: 72px;
+  padding: 0 28px;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e2ebe5;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-shadow: 0 2px 10px rgba(20, 50, 35, 0.04);
+}
+
+.ai-chef-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ai-chef-back {
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid #dbe6df;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #17231d;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.ai-chef-back:hover {
+  background: #f0f6f2;
+  border-color: #b9cec0;
+}
+
+.ai-chef-brand-icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 12px;
+
+  background: #eaf5ee;
+  color: #176b3f;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-chef-header h1 {
+  margin: 0;
+
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.2;
+
+  color: #17231d;
+}
+
+.ai-chef-header p {
+  margin: 3px 0 0;
+
+  font-size: 12px;
+  color: #708078;
+}
+
+
+/* =========================================================
+   NEW CHAT BUTTON
+   ========================================================= */
+
+.new-chat-button {
+  height: 40px;
+
+  padding: 0 15px;
+
+  border: 1px solid #176b3f;
+  border-radius: 10px;
+
+  background: #176b3f;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.new-chat-button:hover {
+  background: #125a34;
+  border-color: #125a34;
+}
+
+.new-chat-button:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================================
+   CHAT AREA
+   ========================================================= */
+
+.ai-chef-chat {
+  width: min(900px, calc(100% - 40px));
+
+  margin: 0 auto;
+
+  flex: 1;
+
+  padding: 38px 0 145px;
+}
+
+
+/* =========================================================
+   WELCOME SECTION
+   ========================================================= */
+
+.ai-chef-welcome {
+  text-align: center;
+
+  max-width: 680px;
+  margin: 0 auto 34px;
+}
+
+.welcome-icon {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 15px;
+
+  border-radius: 17px;
+
+  background: #e8f4ed;
+  color: #176b3f;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-chef-welcome h2 {
+  margin: 0;
+
+  font-size: 27px;
+  line-height: 1.25;
+
+  font-weight: 760;
+
+  color: #17231d;
+}
+
+.ai-chef-welcome > p {
+  max-width: 570px;
+
+  margin: 10px auto 22px;
+
+  font-size: 14px;
+  line-height: 1.65;
+
+  color: #6c7b73;
+}
+
+
+/* =========================================================
+   SUGGESTIONS
+   ========================================================= */
+
+.suggestion-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+}
+
+.suggestion-list button {
+  padding: 9px 13px;
+
+  border: 1px solid #d5e3da;
+  border-radius: 999px;
+
+  background: #ffffff;
+  color: #315340;
+
+  font-size: 12.5px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.suggestion-list button:hover {
+  background: #edf6f0;
+  border-color: #a9c6b4;
+  color: #176b3f;
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.messages-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  width: 100%;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  width: 100%;
+}
+
+.assistant-message {
+  justify-content: flex-start;
+}
+
+.user-message {
+  justify-content: flex-end;
+  flex-direction: row;
+}
+
+.user-message .message-avatar {
+  order: 2;
+}
+
+.user-message .message-bubble {
+  order: 1;
+}
+
+
+/* =========================================================
+   MESSAGE AVATAR
+   ========================================================= */
+
+.message-avatar {
+  flex: 0 0 34px;
+
+  width: 34px;
+  height: 34px;
+
+  margin-top: 2px;
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assistant-message .message-avatar {
+  background: #e7f3ec;
+  color: #176b3f;
+}
+
+.user-message .message-avatar {
+  background: #dfe9e3;
+  color: #294636;
+}
+
+
+/* =========================================================
+   MESSAGE BUBBLE
+   ========================================================= */
+
+.message-bubble {
+  max-width: min(720px, 78%);
+
+  padding: 13px 16px;
+
+  border-radius: 14px;
+
+  font-size: 14px;
+  line-height: 1.65;
+
+  overflow-wrap: anywhere;
+}
+
+.assistant-message .message-bubble {
+  background: #ffffff;
+
+  border: 1px solid #e0e9e3;
+
+  color: #26342c;
+
+  border-top-left-radius: 5px;
+
+  box-shadow: 0 3px 12px rgba(20, 50, 35, 0.035);
+}
+
+.user-message .message-bubble {
+  background: #176b3f;
+  color: #ffffff;
+
+  border-top-right-radius: 5px;
+
+  box-shadow: 0 3px 10px rgba(23, 107, 63, 0.12);
+}
+
+
+/* =========================================================
+   MARKDOWN CONTENT
+   ========================================================= */
+
+.message-bubble p {
+  margin: 0 0 8px;
+}
+
+.message-bubble p:last-child {
+  margin-bottom: 0;
+}
+
+.message-bubble strong {
+  font-weight: 700;
+}
+
+.message-bubble h1,
+.message-bubble h2,
+.message-bubble h3 {
+  margin: 12px 0 6px;
+
+  line-height: 1.3;
+}
+
+.message-bubble h1 {
+  font-size: 19px;
+}
+
+.message-bubble h2 {
+  font-size: 17px;
+}
+
+.message-bubble h3 {
+  font-size: 15px;
+}
+
+.message-bubble ul,
+.message-bubble ol {
+  margin: 5px 0 8px;
+  padding-left: 20px;
+}
+
+.message-bubble li {
+  margin-bottom: 3px;
+}
+
+.message-bubble li:last-child {
+  margin-bottom: 0;
+}
+
+.message-bubble hr {
+  border: 0;
+  border-top: 1px solid #dfe8e2;
+
+  margin: 12px 0;
+}
+
+.message-bubble code {
+  background: #eef5f0;
+
+  color: #24563a;
+
+  padding: 2px 5px;
+
+  border-radius: 5px;
+
+  font-size: 0.9em;
+}
+
+.message-bubble blockquote {
+  margin: 8px 0;
+
+  padding: 7px 12px;
+
+  border-left: 3px solid #176b3f;
+
+  background: #f2f7f4;
+
+  color: #52665a;
+}
+
+
+/* =========================================================
+   TYPING INDICATOR
+   ========================================================= */
+
+.message-bubble.typing {
+  min-width: 58px;
+
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 14px 15px;
+}
+
+.typing span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #6d8275;
+
+  animation: typingAnimation 1.2s infinite ease-in-out;
+}
+
+.typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes typingAnimation {
+  0%,
+  60%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+
+/* =========================================================
+   INPUT AREA
+   ========================================================= */
+
+.ai-chef-input-area {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  z-index: 15;
+
+  padding: 12px 20px 15px;
+
+  background: rgba(247, 250, 248, 0.96);
+
+  border-top: 1px solid #e1eae4;
+
+  backdrop-filter: blur(12px);
+}
+
+.ai-chef-input-box {
+  width: min(900px, 100%);
+
+  min-height: 52px;
+
+  margin: 0 auto;
+
+  padding: 6px 7px 6px 15px;
+
+  background: #ffffff;
+
+  border: 1px solid #cedcd3;
+  border-radius: 14px;
+
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+
+  box-shadow: 0 5px 20px rgba(20, 50, 35, 0.07);
+
+  transition: 0.18s ease;
+}
+
+.ai-chef-input-box:focus-within {
+  border-color: #176b3f;
+
+  box-shadow:
+    0 0 0 3px rgba(23, 107, 63, 0.09),
+    0 5px 20px rgba(20, 50, 35, 0.07);
+}
+
+.ai-chef-input-box textarea {
+  flex: 1;
+
+  width: 100%;
+
+  min-height: 38px;
+  max-height: 120px;
+
+  padding: 9px 0;
+
+  border: none;
+  outline: none;
+
+  resize: none;
+
+  background: transparent;
+
+  color: #17231d;
+
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ai-chef-input-box textarea::placeholder {
+  color: #91a097;
+}
+
+.ai-chef-input-box textarea:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+
+/* =========================================================
+   SEND BUTTON
+   ========================================================= */
+
+.send-button {
+  flex: 0 0 40px;
+
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #176b3f;
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.18s ease;
+}
+
+.send-button:hover:not(:disabled) {
+  background: #125a34;
+}
+
+.send-button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.send-button:disabled {
+  background: #cbd8d0;
+  color: #ffffff;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   INPUT NOTE
+   ========================================================= */
+
+.input-note {
+  width: min(900px, 100%);
+
+  margin: 7px auto 0;
+
+  text-align: center;
+
+  font-size: 10.5px;
+
+  color: #89968f;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .ai-chef-header {
+    min-height: 64px;
+
+    padding: 0 14px;
+  }
+
+  .ai-chef-header-left {
+    gap: 9px;
+  }
+
+  .ai-chef-back {
+    width: 36px;
+    height: 36px;
+  }
+
+  .ai-chef-brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .ai-chef-header h1 {
+    font-size: 16px;
+  }
+
+  .ai-chef-header p {
+    font-size: 10.5px;
+  }
+
+  .new-chat-button {
+    width: 40px;
+    height: 36px;
+
+    padding: 0;
+
+    border-radius: 10px;
+  }
+
+  .new-chat-button span {
+    display: none;
+  }
+
+  .ai-chef-chat {
+    width: calc(100% - 24px);
+
+    padding: 25px 0 135px;
+  }
+
+  .ai-chef-welcome {
+    margin-bottom: 25px;
+  }
+
+  .welcome-icon {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 14px;
+  }
+
+  .ai-chef-welcome h2 {
+    font-size: 22px;
+  }
+
+  .ai-chef-welcome > p {
+    font-size: 13px;
+
+    margin-top: 8px;
+  }
+
+  .suggestion-list {
+    gap: 7px;
+  }
+
+  .suggestion-list button {
+    font-size: 11.5px;
+
+    padding: 8px 10px;
+  }
+
+  .message-row {
+    gap: 7px;
+  }
+
+  .message-avatar {
+    flex-basis: 30px;
+
+    width: 30px;
+    height: 30px;
+
+    border-radius: 9px;
+  }
+
+  .message-bubble {
+    max-width: calc(100% - 38px);
+
+    padding: 11px 13px;
+
+    font-size: 13.5px;
+    line-height: 1.58;
+  }
+
+  .ai-chef-input-area {
+    padding: 9px 10px 11px;
+  }
+
+  .ai-chef-input-box {
+    min-height: 48px;
+
+    padding-left: 12px;
+
+    border-radius: 13px;
+  }
+
+  .ai-chef-input-box textarea {
+    font-size: 13px;
+
+    min-height: 34px;
+  }
+
+  .send-button {
+    width: 36px;
+    height: 36px;
+
+    flex-basis: 36px;
+
+    border-radius: 10px;
+  }
+
+  .input-note {
+    font-size: 9px;
+
+    margin-top: 5px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+  .ai-chef-header {
+    padding: 0 10px;
+  }
+
+  .ai-chef-header p {
+    display: none;
+  }
+
+  .ai-chef-chat {
+    width: calc(100% - 18px);
+  }
+
+  .suggestion-list button {
+    width: 100%;
+  }
+
+  .message-bubble {
+    max-width: calc(100% - 36px);
+  }
+}
+/* =========================================================
+   AI CHEF LAYOUT WITH CHAT HISTORY
+   ========================================================= */
+
+.ai-chef-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+
+/* =========================================================
+   CHAT HISTORY SIDEBAR
+   ========================================================= */
+
+.chat-history-sidebar {
+  width: 270px;
+  flex: 0 0 270px;
+
+  background: #ffffff;
+  border-right: 1px solid #e1eae4;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+.chat-history-header {
+  min-height: 72px;
+  padding: 16px 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #e7eee9;
+}
+
+.chat-history-header h2 {
+  margin: 0;
+
+  font-size: 14px;
+  font-weight: 750;
+
+  color: #17231d;
+}
+
+.chat-history-header p {
+  margin: 3px 0 0;
+
+  font-size: 10.5px;
+  color: #7b8a82;
+}
+
+.history-new-button {
+  width: 34px;
+  height: 34px;
+
+  border: 1px solid #d4e2d9;
+  border-radius: 9px;
+
+  background: #f4f8f5;
+  color: #176b3f;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.history-new-button:hover {
+  background: #eaf4ed;
+  border-color: #b8cfbf;
+}
+
+
+/* =========================================================
+   HISTORY LIST
+   ========================================================= */
+
+.chat-history-list {
+  flex: 1;
+
+  padding: 10px;
+
+  overflow-y: auto;
+}
+
+.history-chat-item {
+  width: 100%;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  background: transparent;
+
+  padding: 10px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  margin-bottom: 4px;
+
+  color: #24372c;
+}
+
+.history-chat-item:hover {
+  background: #f2f7f4;
+  border-color: #e1ebe4;
+}
+
+.history-chat-item.active {
+  background: #eaf5ee;
+  border-color: #cfe3d5;
+}
+
+.history-chat-icon {
+  width: 31px;
+  height: 31px;
+
+  flex: 0 0 31px;
+
+  border-radius: 8px;
+
+  background: #f0f6f2;
+  color: #176b3f;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.history-chat-item.active
+.history-chat-icon {
+  background: #d8ecdf;
+}
+
+.history-chat-info {
+  min-width: 0;
+
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.history-chat-info strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  font-size: 12px;
+  font-weight: 650;
+
+  color: #25372c;
+}
+
+.history-chat-info span {
+  font-size: 9.5px;
+  color: #87958d;
+}
+
+.history-delete-button {
+  width: 28px;
+  height: 28px;
+
+  flex: 0 0 28px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: transparent;
+  color: #94a29a;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  opacity: 0;
+}
+
+.history-chat-item:hover
+.history-delete-button {
+  opacity: 1;
+}
+
+.history-delete-button:hover {
+  background: #fff0f0;
+  color: #c64545;
+}
+
+
+/* =========================================================
+   EMPTY HISTORY
+   ========================================================= */
+
+.history-empty {
+  min-height: 220px;
+
+  padding: 30px 18px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  color: #93a097;
+}
+
+.history-empty svg {
+  color: #9daaa4;
+  margin-bottom: 10px;
+}
+
+.history-empty p {
+  margin: 0 0 4px;
+
+  font-size: 12px;
+  font-weight: 650;
+
+  color: #66766d;
+}
+
+.history-empty span {
+  font-size: 10px;
+  line-height: 1.5;
+
+  color: #96a29c;
+}
+
+
+/* =========================================================
+   MAIN CHAT
+   ========================================================= */
+
+.ai-chef-main {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-chef-main .ai-chef-chat {
+  width: min(900px, calc(100% - 40px));
+}
+
+
+/* =========================================================
+   MOBILE HISTORY BUTTON
+   ========================================================= */
+
+.history-mobile-button {
+  display: none;
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid #dbe6df;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #17231d;
+
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.history-mobile-button:hover {
+  background: #f0f6f2;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .chat-history-sidebar {
+    width: 235px;
+    flex-basis: 235px;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .history-mobile-button {
+    display: flex;
+  }
+
+  .ai-chef-layout {
+    position: relative;
+  }
+
+  .chat-history-sidebar {
+    position: fixed;
+
+    top: 64px;
+    left: 0;
+    bottom: 0;
+
+    width: min(300px, 86vw);
+
+    z-index: 30;
+
+    transform: translateX(-105%);
+
+    transition:
+      transform 0.22s ease;
+
+    box-shadow:
+      8px 0 25px
+      rgba(20, 50, 35, 0.08);
+  }
+
+  .chat-history-sidebar.history-open {
+    transform: translateX(0);
+  }
+
+  .ai-chef-main {
+    width: 100%;
+  }
+
+  .ai-chef-main .ai-chef-chat {
+    width: calc(100% - 24px);
+  }
+
+  .history-delete-button {
+    opacity: 1;
+  }
+
+}
+
+
+@media (max-width: 420px) {
+
+  .history-mobile-button {
+    width: 35px;
+    height: 35px;
+  }
+
+}

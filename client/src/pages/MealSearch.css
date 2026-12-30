@@ -1,0 +1,834 @@
+/* =========================================================
+   SMART KITCHEN - MEAL SEARCH
+   Light professional UI
+   ========================================================= */
+
+.meal-search-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  background: #f6f8f7;
+  color: #17211c;
+  box-sizing: border-box;
+}
+
+.meal-search-page *,
+.meal-search-page *::before,
+.meal-search-page *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.meal-search-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e5ebe7;
+  backdrop-filter: blur(12px);
+}
+
+.meal-search-header-inner {
+  width: min(1180px, calc(100% - 40px));
+  min-height: 84px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.meal-search-back {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dce5df;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #25332b;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.meal-search-back:hover {
+  background: #f0f6f2;
+  border-color: #b9cdbf;
+  transform: translateX(-2px);
+}
+
+.meal-search-heading {
+  flex: 1;
+}
+
+.meal-search-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.meal-search-title-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e8f4ed;
+  color: #176b3f;
+}
+
+.meal-search-title-row h1 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 750;
+  letter-spacing: -0.3px;
+  color: #16231b;
+}
+
+.meal-search-title-row p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #718078;
+}
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.meal-search-content {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 38px 0 80px;
+}
+
+/* =========================================================
+   INTRO / SEARCH
+   ========================================================= */
+
+.meal-search-search-section {
+  padding: 42px;
+  border: 1px solid #e1e9e4;
+  border-radius: 24px;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(53, 145, 91, 0.13),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #ffffff 0%, #f8fbf9 100%);
+  box-shadow: 0 12px 35px rgba(25, 55, 39, 0.06);
+}
+
+.meal-search-intro {
+  max-width: 700px;
+}
+
+.meal-search-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 1.5px;
+  color: #25804d;
+}
+
+.meal-search-intro h2 {
+  margin: 0;
+  color: #14231a;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.meal-search-intro p {
+  max-width: 620px;
+  margin: 16px 0 0;
+  color: #68766e;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   SEARCH FORM
+   ========================================================= */
+
+.meal-search-form {
+  width: 100%;
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 164px;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.meal-search-input-wrapper {
+  position: relative;
+  min-width: 0;
+}
+
+.meal-search-input-icon {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  z-index: 2;
+  transform: translateY(-50%);
+  color: #718078;
+  pointer-events: none;
+}
+
+.meal-search-input-wrapper input {
+  width: 100%;
+  height: 56px;
+  padding: 0 52px;
+  border: 1px solid #d5dfd9;
+  border-radius: 14px;
+  outline: none;
+  background: #ffffff;
+  color: #18241d;
+  font-family: inherit;
+  font-size: 15px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.meal-search-input-wrapper input::placeholder {
+  color: #98a39d;
+}
+
+.meal-search-input-wrapper input:hover {
+  border-color: #bdccc3;
+}
+
+.meal-search-input-wrapper input:focus {
+  border-color: #25804d;
+  box-shadow: 0 0 0 4px rgba(37, 128, 77, 0.11);
+}
+
+.meal-search-clear {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 9px;
+  background: #f0f3f1;
+  color: #637068;
+  cursor: pointer;
+}
+
+.meal-search-clear:hover {
+  background: #e5ebe7;
+  color: #25332b;
+}
+
+.meal-search-submit {
+  height: 56px;
+  border: 0;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #176b3f;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  box-shadow: 0 7px 16px rgba(23, 107, 63, 0.18);
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.meal-search-submit:hover:not(:disabled) {
+  background: #125b34;
+  transform: translateY(-1px);
+  box-shadow: 0 9px 20px rgba(23, 107, 63, 0.23);
+}
+
+.meal-search-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.meal-search-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   EXAMPLES
+   ========================================================= */
+
+.meal-search-examples {
+  margin-top: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.meal-search-examples > span {
+  padding-top: 8px;
+  color: #7b8780;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.meal-search-example-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.meal-search-example-list button {
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 1px solid #dce5df;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #405048;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.meal-search-example-list button:hover:not(:disabled) {
+  border-color: #9db9a7;
+  background: #edf7f1;
+  color: #176b3f;
+}
+
+.meal-search-example-list button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.meal-search-loading {
+  margin-top: 28px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #dce9e1;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(25, 55, 39, 0.04);
+}
+
+.meal-search-loading-icon {
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #e8f4ed;
+  color: #176b3f;
+}
+
+.meal-search-loading h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #1d2b23;
+}
+
+.meal-search-loading p {
+  margin: 5px 0 0;
+  color: #78847d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.meal-search-error {
+  margin-top: 28px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border: 1px solid #efd9d4;
+  border-radius: 18px;
+  background: #fffaf9;
+}
+
+.meal-search-error-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #fce9e5;
+  color: #b94a3b;
+}
+
+.meal-search-error h3 {
+  margin: 2px 0 4px;
+  color: #6e3028;
+  font-size: 15px;
+}
+
+.meal-search-error p {
+  margin: 0;
+  color: #875c55;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* =========================================================
+   RESULTS
+   ========================================================= */
+
+.meal-search-results {
+  margin-top: 42px;
+}
+
+.meal-search-results-header {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.meal-search-results-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #27804f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.meal-search-results-header h2 {
+  margin: 0;
+  color: #17241c;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 780;
+  letter-spacing: -0.5px;
+}
+
+.meal-search-results-header h2 span {
+  color: #176b3f;
+}
+
+.meal-search-result-count {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border: 1px solid #dce5df;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #647168;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* =========================================================
+   RECIPE GRID
+   ========================================================= */
+
+.meal-search-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.meal-search-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e0e8e3;
+  border-radius: 18px;
+  background: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 7px 22px rgba(28, 52, 39, 0.045);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.meal-search-card:hover {
+  transform: translateY(-4px);
+  border-color: #c9dacf;
+  box-shadow: 0 14px 32px rgba(28, 52, 39, 0.1);
+}
+
+.meal-search-card:focus-visible {
+  outline: 3px solid rgba(37, 128, 77, 0.2);
+  outline-offset: 3px;
+}
+
+.meal-search-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background: #edf2ee;
+}
+
+.meal-search-card-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.meal-search-card:hover .meal-search-card-image {
+  transform: scale(1.035);
+}
+
+.meal-search-card-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e9f2ec, #dfeae3);
+  color: #6d8b79;
+}
+
+.meal-search-difficulty {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 6px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #355043;
+  font-size: 10px;
+  font-weight: 750;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.meal-search-card-body {
+  padding: 18px;
+}
+
+.meal-search-card-body h3 {
+  margin: 0;
+  color: #17241c;
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 750;
+}
+
+.meal-search-card-description {
+  margin: 8px 0 0;
+  color: #707d75;
+  font-size: 13px;
+  line-height: 1.55;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meal-search-card-meta {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.meal-search-card-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #66746c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.meal-search-card-meta svg {
+  color: #358158;
+}
+
+.meal-search-card-cuisine {
+  margin-top: 12px;
+  color: #27804f;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.meal-search-view-button {
+  width: 100%;
+  height: 40px;
+  margin-top: 17px;
+  border: 1px solid #d6e3db;
+  border-radius: 10px;
+  background: #f4f8f5;
+  color: #176b3f;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.meal-search-view-button:hover {
+  border-color: #176b3f;
+  background: #176b3f;
+  color: #ffffff;
+}
+
+/* =========================================================
+   EMPTY
+   ========================================================= */
+
+.meal-search-empty {
+  width: min(600px, 100%);
+  margin: 65px auto 0;
+  text-align: center;
+}
+
+.meal-search-empty-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: #e8f4ed;
+  color: #176b3f;
+}
+
+.meal-search-empty h2 {
+  margin: 0;
+  color: #1b2921;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.meal-search-empty p {
+  margin: 9px auto 0;
+  max-width: 470px;
+  color: #758179;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* =========================================================
+   MOBILE BOTTOM NAV
+   ========================================================= */
+
+.meal-search-mobile-nav {
+  display: none;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 950px) {
+  .meal-search-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .meal-search-search-section {
+    padding: 34px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .meal-search-header-inner {
+    width: calc(100% - 28px);
+    min-height: 72px;
+    gap: 12px;
+  }
+
+  .meal-search-back {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+    border-radius: 10px;
+  }
+
+  .meal-search-title-icon {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+    border-radius: 10px;
+  }
+
+  .meal-search-title-row {
+    gap: 9px;
+  }
+
+  .meal-search-title-row h1 {
+    font-size: 17px;
+  }
+
+  .meal-search-title-row p {
+    font-size: 11px;
+  }
+
+  .meal-search-content {
+    width: calc(100% - 28px);
+    padding: 20px 0 90px;
+  }
+
+  .meal-search-search-section {
+    padding: 25px 19px;
+    border-radius: 19px;
+  }
+
+  .meal-search-intro h2 {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+
+  .meal-search-intro p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .meal-search-form {
+    margin-top: 23px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .meal-search-submit {
+    width: 100%;
+  }
+
+  .meal-search-examples {
+    gap: 7px;
+  }
+
+  .meal-search-examples > span {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .meal-search-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .meal-search-card-image-wrapper {
+    height: 215px;
+  }
+
+  .meal-search-results {
+    margin-top: 30px;
+  }
+
+  .meal-search-results-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .meal-search-results-header h2 {
+    font-size: 21px;
+  }
+
+  .meal-search-result-count {
+    align-self: flex-start;
+  }
+
+  .meal-search-loading,
+  .meal-search-error {
+    padding: 18px;
+  }
+
+  .meal-search-mobile-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    height: 68px;
+    padding: 7px 10px calc(7px + env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #dfe7e2;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(12px);
+  }
+
+  .meal-search-mobile-nav button {
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    color: #7b8780;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+
+  .meal-search-mobile-nav button.active {
+    color: #176b3f;
+  }
+
+  .meal-search-mobile-nav button svg {
+    width: 19px;
+    height: 19px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 420px) {
+  .meal-search-intro h2 {
+    font-size: 27px;
+  }
+
+  .meal-search-card-image-wrapper {
+    height: 200px;
+  }
+
+  .meal-search-card-body {
+    padding: 16px;
+  }
+}
